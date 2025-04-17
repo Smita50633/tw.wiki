@@ -4,7 +4,7 @@
 ### heading 3
 _i am very happy_
 `i am a very good technical writer`
-![Uploading elder.jpg…](https://[github.com](https://github.com/Smita50633/tw/blob/main/4k-spring-wallpaper-1.jpg)/Smita50633/tw/blob/main/4k-spring-wallpaper-1.jpg)
+![Uploading elder.jpg…](https://github.com/Smita50633/tw/blob/main/4k-spring-wallpaper-1.jpg)
 
 |dsa|oops|cn|
 ---|---|---
